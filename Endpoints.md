@@ -19,6 +19,7 @@ where `ID` is the post id.
 | Get Paramaters | default value | options                                                             | required |
 |----------------|---------------|---------------------------------------------------------------------|----------|
 | thumb          | thumbnail     | [LINK](https://codex.wordpress.org/Post_Thumbnails#Thumbnail_Sizes) | no       |
+| format         | html          | html, text                                                          | no       |
 
 ### Categories
 
